@@ -20,9 +20,8 @@ This project analyzes textual content and classifies news as real or fake using 
 - Enhance dataset size and balance.
 - Experiment with transformer models (e.g., BERT).
 
-  ---
 
 ## How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Zainabadell/TEXT_CLASSIFICATION.git
+   git clone https://github.com/Zainabadell/Fake_News_Detection.git
